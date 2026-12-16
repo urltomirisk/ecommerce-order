@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Order Management</h1>
+
+    <form id="order-form">
+        <input type="hidden" id="order-id">
+        <div class="field">
+            <label for="customerName">Customer name</label>
+            <input type="text" id="customerName" placeholder="Tomiris" required>
+        </div>
+        <div class="field">
+            <label for="product">Product</label>
+            <input type="text" id="product" placeholder="Laptop" required>
+        </div>
+        <div class="field">
+            <label for="totalPrice">Total price</label>
+            <input type="number" id="totalPrice" step="0.01" min="0" placeholder="1500" required>
+        </div>
+        <div class="buttons">
+            <button type="submit" id="submit-btn">Add order</button>
+            <button type="button" id="cancel-btn" class="secondary hidden">Cancel</button>
+        </div>
+    </form>
+
+    <p id="message"></p>
+
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Product</th>
+            <th>Total price</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody id="orders-body"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
